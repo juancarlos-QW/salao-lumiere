@@ -118,9 +118,12 @@ Já está configurado no `<head>` do `index.html`:
 - **Open Graph** — o cartão com imagem que aparece quando alguém manda o link no WhatsApp,
   Instagram ou Facebook. A imagem é a `img/og.png`.
 
-**Depois de publicar, troque `https://www.lumiere.com.br/` pelo endereço real do site.**
-Ele aparece na tag `<link rel="canonical">`, nas tags `og:`/`twitter:` e dentro do bloco de
-dados estruturados. Enquanto estiver com o endereço de exemplo, o preview não carrega a imagem.
+As tags já apontam para o endereço publicado: **https://juancarlos-qw.github.io/salao-lumiere/**
+
+Ao migrar para um domínio próprio (ex.: `https://www.seusalao.com.br/`), troque esse endereço
+na tag `<link rel="canonical">`, nas tags `og:`/`twitter:` e dentro do bloco de dados
+estruturados — são seis ocorrências no topo do `index.html`. Se ficarem apontando para o
+endereço antigo, o preview do link para de carregar a imagem.
 
 Também vale atualizar, no mesmo bloco de dados estruturados: `geo` (latitude e longitude reais),
 `postalCode` e a nota em `aggregateRating` — o Google pode penalizar avaliação que não
@@ -151,12 +154,27 @@ Tudo respeita a preferência de **movimento reduzido** do sistema: quem tem essa
 
 ## Publicar na internet
 
-Qualquer hospedagem de site estático serve, todas com plano gratuito:
+O site **já está no ar** em https://juancarlos-qw.github.io/salao-lumiere/, pelo GitHub Pages.
 
-- **Netlify** — arraste a pasta inteira em `app.netlify.com/drop`. Fica no ar em segundos.
-- **Vercel** ou **GitHub Pages** — mesma ideia.
+Para atualizar depois de mexer em qualquer arquivo:
 
-Depois é só apontar o domínio próprio (ex.: `salaolumiere.com.br`) nas configurações.
+```bash
+git add -A
+git commit -m "descreva o que mudou"
+git push
+```
+
+Em cerca de um minuto a alteração aparece no site.
+
+### Usar domínio próprio (ex.: salaolumiere.com.br)
+
+1. No painel do seu registrador de domínio, aponte para o GitHub Pages:
+   - registro `CNAME` de `www` → `juancarlos-qw.github.io`
+   - ou registros `A` do domínio raiz → `185.199.108.153`, `185.199.109.153`,
+     `185.199.110.153`, `185.199.111.153`
+2. No repositório: **Settings → Pages → Custom domain**, digite o domínio e salve.
+3. Marque **Enforce HTTPS** (aparece alguns minutos depois, quando o certificado é emitido).
+4. Troque o endereço nas tags de SEO do `index.html`, como descrito na seção acima.
 
 ---
 

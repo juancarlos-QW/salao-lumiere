@@ -83,14 +83,15 @@ horários e perguntas frequentes — é todo editável e está documentado passo
 
 ---
 
-## Publicar
+## No ar
 
-Serve qualquer hospedagem estática. Pelo próprio GitHub:
+**https://juancarlos-qw.github.io/salao-lumiere/**
 
-**Settings → Pages → Source: Deploy from a branch → `main` / `root`**
+Publicado via GitHub Pages a partir da branch `main`. Cada `git push` atualiza o site
+automaticamente em cerca de um minuto.
 
-O site fica no ar em `https://juancarlos-QW.github.io/salao-lumiere/`.
+Também funciona em qualquer outra hospedagem estática — basta arrastar a pasta em
+[Netlify Drop](https://app.netlify.com/drop) ou usar a Vercel.
 
-Também funciona arrastando a pasta em [Netlify Drop](https://app.netlify.com/drop) ou pela
-Vercel. Depois de publicar, lembre de trocar o endereço de exemplo nas tags de SEO do
-`index.html`.
+Ao migrar para um domínio próprio, troque o endereço nas tags de SEO no topo do `index.html`
+(`canonical`, `og:`, `twitter:` e o bloco de dados estruturados).
