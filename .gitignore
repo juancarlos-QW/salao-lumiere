@@ -1,0 +1,17 @@
+# dependências (o projeto não usa nenhuma, mas evita commit acidental)
+node_modules/
+package-lock.json
+
+# sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# editores
+.vscode/
+.idea/
+*.swp
+
+# temporários
+*.log
+.cache/
