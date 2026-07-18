@@ -4,7 +4,9 @@ Site de página única para salão de beleza, com animações 3D, agendamento pe
 SEO local configurado. **Sem frameworks, sem build, sem dependências** — HTML, CSS e
 JavaScript puros.
 
-![Lumière — Beleza que transforma](img/og.png)
+### 🔗 [**Ver o site ao vivo**](https://juancarlos-qw.github.io/salao-lumiere/)
+
+[![Lumière — Beleza que transforma](img/og.png)](https://juancarlos-qw.github.io/salao-lumiere/)
 
 ---
 
